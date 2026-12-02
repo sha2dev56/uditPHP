@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad 3</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f5f5f5;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        h1,
+        p {
+            color: blue;
+        }
+
+        input,
+        textarea {
+            font-family: "Segoe UI", sans-serif;
+            font-size: 1rem;
+            padding: 3px 8px;
+        }
+
+        form {
+            width: 365px;
+            max-width: 100%;
+        }
+
+        table {
+            width: 100%;
+            background-color: blue;
+            border: 2px solid white;
+            border-collapse: collapse;
+        }
+
+        td {
+            border: 2px solid white;
+            padding: 3px;
+        }
+
+        td:first-child {
+            width: 100px;
+            color: white;
+            text-align: right;
+            vertical-align: top;
+        }
+
+        textarea {
+            width: 100%;
+            height: 95px;
+        }
+
+        .boton {
+            text-align: center;
+            margin-top: 18px;
+        }
+        .grande{
+            width: 75%;
+        }
+        .mediano {
+            width: 50%;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Mándame tus comentarios</h1>
+    <p>Puedes mandarme tus comentarios.
+        Utiliza este formulario y te contestaré en cuanto pueda.
+        Por favor comprueba que has escrito bien tu e-mail
+    </p>
+
+
+    <form action="actividad-3-recibir.php" method="post">
+
+        <table>
+            <tr>
+                <td>Nombre:</td>
+                <td>
+                    <input type="text" name="nombre" class="grande" required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>E-mail:</td>
+                <td>
+                    <input type="email" name="email" class="grande" required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Asunto:</td>
+                <td>
+                    <input type="text" name="asunto" class="mediano" required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Comentarios:</td>
+                <td>
+                    <textarea name="comentarios" required></textarea>
+                </td>
+            </tr>
+        </table>
+
+        <div class="boton">
+            <input type="submit" value="Enviar">
+        </div>
+
+    </form>
+
+
+</body>
+
+</html>
