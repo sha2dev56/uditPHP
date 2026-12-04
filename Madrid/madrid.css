@@ -1,0 +1,61 @@
+    @import url('https://fonts.googleapis.com/css2?family=Signika:wght@300..700&display=swap');
+    * {
+        box-sizing: border-box;
+    }
+   body {
+    margin: 0;
+    background: no-repeat center center fixed;
+    background-size: cover;
+    font-family: "Signika", sans-serif;
+    }
+    nav {
+        background: black;
+        position: absolute;
+        top: 0;
+        right: 0;
+        padding: 10px;
+
+    }
+    a {
+        color: white;
+        padding: 10px;
+        font-size: 1.2rem;
+        font-weight: bold;
+        text-decoration: none;
+    }
+    article {
+        width: 50%;
+        margin: 35vh auto;
+        background: #0006;
+        color: white;
+        text-align: center;
+        padding: 30px;
+    }
+    header {
+         background: #fff6;
+        position: absolute;
+        bottom: 30px;
+        left: 30px;
+        padding: 10px;
+    }
+footer {
+    background: black;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+footer img {
+    width: 100px;
+    height: auto;
+}
+
+footer a {
+    color: white;
+    font-size: 0.9rem;
+}
